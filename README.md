@@ -4,8 +4,7 @@
 
 | ファイル・フォルダー | 用途 |
 |---|---|
-| [7seg_clock.X](7seg_clock.X/) | MPLAB X でそのまま開ける PIC16F18326 用プロジェクトです。 |
-| [main.c](7seg_clock.X/main.c) | 時計本体のソースコードです。自動調光や消灯のしきい値もここで設定します。 |
+| [7seg_clock.X](7seg_clock.X/) | MPLAB X でそのまま開ける PIC16F18326 用プロジェクトです。 
 | [ClockSync.exe](ClockSync.exe) | Windows 用の時刻同期ツールです。インストールは不要です。 |
 
 ## 部品表
