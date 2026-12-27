@@ -52,7 +52,6 @@ C3・C4 は、水晶の指定負荷容量が 12.5 pF、配線などの浮遊容�
 |---|---:|---|
 | MPLAB PICkit Basic | 1 台 | PIC への書き込みと UART 通信 |
 | USB データ通信ケーブル | 1 本 | Windows PC と PICkit Basic の接続 |
-| ジャンパー線 | 2 本 | ICSP の 5 本に追加する TX・RX 用 |
 
 ## PIC への書き込み
 
